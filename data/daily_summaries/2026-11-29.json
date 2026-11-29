@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-29",
+  "analysis": {
+    "overall": "You had a fantastic day with 94% time in range and an average glucose of 107 mg/dL, keeping spikes mild and handling small low dips quickly.",
+    "mood": "great",
+    "events": [
+      {
+        "time": "4:29 PM",
+        "title": "Afternoon peak",
+        "description": "Glucose briefly topped out at 203 mg/dL after a rise earlier in the afternoon, but small correction boluses and automated adjustments brought it back down under control within an hour.",
+        "type": "high"
+      },
+      {
+        "time": "6:49 PM",
+        "title": "Post-dinner dip",
+        "description": "Insulin for a 40g carb dinner outpaced digestion slightly, sending glucose down to 71 mg/dL before a temporary target helped level it off.",
+        "type": "low"
+      },
+      {
+        "time": "5:39 AM",
+        "title": "Early morning low",
+        "description": "Sugar drifted quietly down to 64 mg/dL during sleep, but reduced automated basal insulin allowed it to self-correct back to safe levels by 6:00 AM.",
+        "type": "low"
+      },
+      {
+        "time": "10:19 AM",
+        "title": "Smooth late-morning meal",
+        "description": "Bolusing 3.7u for a 50g carb meal was timed exceptionally well, keeping glucose perfectly flat around 83\u201390 mg/dL with zero post-meal spike.",
+        "type": "meal"
+      },
+      {
+        "time": "1:17 PM",
+        "title": "Lunch rise",
+        "description": "A 30g carb lunch caused a modest curve up to 161 mg/dL, which was handled smoothly with small corrections as it began coming back down.",
+        "type": "high"
+      }
+    ],
+    "watch_for_tomorrow": "Keep an eye on the early morning hours, as glucose tends to drift low around 5:30 AM prior to waking up."
+  },
+  "stats": {
+    "avg": 107,
+    "min": 64,
+    "max": 203,
+    "pct_in_range": 94,
+    "pct_low": 3,
+    "pct_high": 3,
+    "current": 156
+  }
+}
