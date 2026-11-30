@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-30",
+  "analysis": {
+    "overall": "You spent 90% of the day in range with fantastic overall control, though an early morning low dip and a prolonged lunch spike made the second half of the day feel a bit active.",
+    "mood": "good",
+    "events": [
+      {
+        "time": "6:46 PM",
+        "title": "Smooth evening meal response",
+        "description": "Dosing for 30g of carbs kept your glucose nicely controlled in the 110-140 mg/dL range throughout the rest of the evening.",
+        "type": "meal"
+      },
+      {
+        "time": "5:47 AM",
+        "title": "Early morning low dip",
+        "description": "Glucose gradually drifted downward overnight, reaching a low of 60 mg/dL before your temporary target and profile adjustments helped bring it back up.",
+        "type": "low"
+      },
+      {
+        "time": "11:11 AM",
+        "title": "Post-meal spike after lunch",
+        "description": "After a 40g carb meal, glucose steadily climbed over two hours to a peak of 203 mg/dL despite initial insulin coverage.",
+        "type": "high"
+      },
+      {
+        "time": "2:06 PM",
+        "title": "Rapid afternoon drop",
+        "description": "Stacked correction doses alongside an afternoon bolus brought glucose tumbling down quickly from 191 mg/dL back to 72 mg/dL.",
+        "type": "low"
+      }
+    ],
+    "watch_for_tomorrow": "Watch out for stacking multiple small corrections during high post-meal peaks, as their combined effect can cause a steep crash later in the afternoon."
+  },
+  "stats": {
+    "avg": 119,
+    "min": 60,
+    "max": 203,
+    "pct_in_range": 90,
+    "pct_low": 3,
+    "pct_high": 8,
+    "current": 72
+  }
+}
