@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-01",
+  "analysis": {
+    "overall": "Today involved a mix of elevated readings and aggressive corrections, culminating in a smooth recovery by evening.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "9:03 AM",
+        "title": "Morning Spike",
+        "description": "Glucose rose sharply following breakfast, reaching over 230 mg/dL as multiple correction boluses lagged behind the surge.",
+        "type": "high"
+      },
+      {
+        "time": "3:51 PM",
+        "title": "Peak Elevation",
+        "description": "Levels plateaued at the day's maximum of 280 mg/dL after a heavy afternoon meal bolus, staying high for several hours.",
+        "type": "high"
+      },
+      {
+        "time": "8:40 PM",
+        "title": "Evening Meal & Pre-dip",
+        "description": "A 70g carb meal was taken while glucose was already trending down, leading to a dip near 87 mg/dL before a stable recovery.",
+        "type": "meal"
+      },
+      {
+        "time": "11:20 PM",
+        "title": "Nighttime Stability",
+        "description": "Glucose leveled out comfortably in the 100-110 mg/dL range with steady flat trends heading into the night.",
+        "type": "stable"
+      }
+    ],
+    "watch_for_tomorrow": "Watch out for stacking corrections when dealing with stubborn highs after meals."
+  },
+  "stats": {
+    "avg": 175,
+    "min": 87,
+    "max": 280,
+    "pct_in_range": 57,
+    "pct_low": 0,
+    "pct_high": 43,
+    "current": 104
+  }
+}
