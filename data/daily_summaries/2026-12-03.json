@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-03",
+  "analysis": {
+    "overall": "You had a generally steady day with strong time-in-range, though a couple of afternoon and late-night stubborn spikes required multiple small corrections to bring things back down.",
+    "mood": "good",
+    "events": [
+      {
+        "time": "8:41 AM",
+        "title": "Morning Meal Rise",
+        "description": "Glucose drifted upward toward 170 mg/dL following breakfast before the meal bolus and automated corrections successfully brought it back down to range by late morning.",
+        "type": "meal"
+      },
+      {
+        "time": "1:19 PM",
+        "title": "Afternoon Spike",
+        "description": "An afternoon meal caused a sharp climb up to around 203 mg/dL, requiring a series of small stacked correction boluses to overcome the resistance.",
+        "type": "high"
+      },
+      {
+        "time": "3:57 PM",
+        "title": "Afternoon Dip",
+        "description": "After the aggressive corrections earlier, glucose drifted down to a low of 61 mg/dL before leveling off nicely into the evening.",
+        "type": "low"
+      },
+      {
+        "time": "9:20 PM",
+        "title": "Site Change",
+        "description": "Performed a site and insulin change in the evening, which helped clear up some of the absorption sluggishness seen earlier in the day.",
+        "type": "stable"
+      },
+      {
+        "time": "12:54 AM",
+        "title": "Late Night Resistance",
+        "description": "Glucose climbed up near 194 mg/dL overnight and needed several cautious correction doses to trend downward peacefully by morning.",
+        "type": "high"
+      }
+    ],
+    "watch_for_tomorrow": "Keep an eye on insulin absorption patterns; the afternoon and overnight resistance suggest your current site might have been getting a bit tired before you changed it."
+  },
+  "stats": {
+    "avg": 116,
+    "min": 61,
+    "max": 206,
+    "pct_in_range": 90,
+    "pct_low": 4,
+    "pct_high": 6,
+    "current": 87
+  }
+}
