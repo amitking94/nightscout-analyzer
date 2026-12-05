@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-05",
+  "analysis": {
+    "overall": "A challenging 24 hours dominated by a stubborn overnight spike after late carbs and a sharp mid-day drop following stacked breakfast doses.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "8:35 PM",
+        "title": "Mild evening dip",
+        "description": "Glucose drifted down to 67 mg/dL, but setting a temporary target helped gently bring you back into range without an overcorrection spike.",
+        "type": "low"
+      },
+      {
+        "time": "11:30 PM",
+        "title": "Overnight high after late meal",
+        "description": "A 30g late meal combined with a brief pump disconnect sent glucose up to a peak of 244 mg/dL, requiring multiple small corrections through the night.",
+        "type": "high"
+      },
+      {
+        "time": "8:30 AM",
+        "title": "Breakfast rise",
+        "description": "A 40g breakfast caused glucose to climb steadily up to 194 mg/dL over the following hour and a half.",
+        "type": "meal"
+      },
+      {
+        "time": "12:05 PM",
+        "title": "Mid-day crash",
+        "description": "Follow-up insulin given around 9:45 AM caught up all at once, pulling glucose down fast to a low of 65 mg/dL around noon.",
+        "type": "low"
+      }
+    ],
+    "watch_for_tomorrow": "Space out follow-up boluses after meals to avoid stacking insulin and causing a drop later in the morning."
+  },
+  "stats": {
+    "avg": 140,
+    "min": 65,
+    "max": 244,
+    "pct_in_range": 70,
+    "pct_low": 3,
+    "pct_high": 26,
+    "current": 99
+  }
+}
