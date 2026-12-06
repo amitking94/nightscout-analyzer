@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-06",
+  "analysis": {
+    "overall": "It was a mixed day highlighted by an exceptionally stable overnight sleep, but framed by an evening low from stacked insulin and a sharp spike following a heavy lunch.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "8:25 PM",
+        "title": "Evening low after stacked insulin",
+        "description": "Multiple small boluses through the late afternoon caught up with you all at once, driving your glucose down to a low of 57 mg/dL.",
+        "type": "low"
+      },
+      {
+        "time": "9:26 PM",
+        "title": "Post-low rebound",
+        "description": "Carbs from low treatment and dinner caused a rapid rise up to 200 mg/dL before small corrections leveled things out.",
+        "type": "high"
+      },
+      {
+        "time": "3:30 AM",
+        "title": "Smooth overnight stability",
+        "description": "Glucose stayed remarkably flat between 70 and 100 mg/dL all through the night, giving your body a steady rest.",
+        "type": "stable"
+      },
+      {
+        "time": "11:38 AM",
+        "title": "70g carb lunch",
+        "description": "You bolused 5.5u for a 70g carb meal, but the rise picked up speed faster than the insulin took full effect.",
+        "type": "meal"
+      },
+      {
+        "time": "2:00 PM",
+        "title": "Afternoon peak",
+        "description": "Glucose peaked at 273 mg/dL following lunch before substantial correction boluses began bringing it back down rapidly.",
+        "type": "high"
+      }
+    ],
+    "watch_for_tomorrow": "Be mindful of active insulin when giving multiple correction boluses close together to avoid a delayed low like yesterday evening."
+  },
+  "stats": {
+    "avg": 137,
+    "min": 57,
+    "max": 273,
+    "pct_in_range": 76,
+    "pct_low": 4,
+    "pct_high": 20,
+    "current": 223
+  }
+}
