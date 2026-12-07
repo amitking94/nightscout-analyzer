@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-07",
+  "analysis": {
+    "overall": "You maintained fantastic control overall with 98% time in range, spending the afternoon and evening cruising steadily in the 70-140 mg/dL zone after catching a morning spike.",
+    "mood": "good",
+    "events": [
+      {
+        "time": "8:32 AM",
+        "title": "Morning spike and bolus",
+        "description": "Glucose climbed up to 171 mg/dL following a sharp upward trend, handled smoothly by a 5u meal bolus that brought levels back down by mid-morning.",
+        "type": "high"
+      },
+      {
+        "time": "1:41 PM",
+        "title": "Afternoon meal coverage",
+        "description": "A 4u meal bolus kept things exceptionally stable, resulting in a gentle, controlled rise and a smooth landing back into range.",
+        "type": "meal"
+      },
+      {
+        "time": "5:40 PM",
+        "title": "Gentle dip below 70",
+        "description": "A brief dip to 67 mg/dL occurred before automated adjustments successfully nudged numbers back up without requiring intervention.",
+        "type": "low"
+      }
+    ],
+    "watch_for_tomorrow": "Keep an eye on morning rise patterns to catch those sharp pre-breakfast upticks earlier."
+  },
+  "stats": {
+    "avg": 111,
+    "min": 67,
+    "max": 171,
+    "pct_in_range": 98,
+    "pct_low": 2,
+    "pct_high": 0,
+    "current": 121
+  }
+}
