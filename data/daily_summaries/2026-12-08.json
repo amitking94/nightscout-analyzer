@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-08",
+  "analysis": {
+    "overall": "Despite a very steady overnight and morning in range, a high-carb afternoon meal and stacked corrections created a high of 305 mg/dL followed by a steep crash into a low.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "11:00 PM",
+        "title": "Steady overnight baseline",
+        "description": "Glucose stayed exceptionally flat overnight, remaining calmly within range between 90 and 150 mg/dL until morning.",
+        "type": "stable"
+      },
+      {
+        "time": "10:44 AM",
+        "title": "Mid-morning elevation",
+        "description": "After breakfast insulin, levels climbed to a peak of 245 mg/dL before coming back down by noon.",
+        "type": "high"
+      },
+      {
+        "time": "1:58 PM",
+        "title": "70g carb lunch bolus",
+        "description": "Logged a larger 70g carb meal with 5.1u of insulin at 89 mg/dL, initiating a quick rise.",
+        "type": "meal"
+      },
+      {
+        "time": "3:19 PM",
+        "title": "Spike to daily peak",
+        "description": "As the meal absorbed, multiple stacked boluses coincided with a sharp surge reaching 305 mg/dL.",
+        "type": "high"
+      },
+      {
+        "time": "5:33 PM",
+        "title": "Late afternoon low crash",
+        "description": "The accumulated insulin on board took effect all at once, pulling glucose rapidly down to a low of 56 mg/dL.",
+        "type": "low"
+      }
+    ],
+    "watch_for_tomorrow": "Watch out for stacking multiple correction doses back-to-back when high after meals, as the delayed overlap can trigger sudden late lows."
+  },
+  "stats": {
+    "avg": 147,
+    "min": 56,
+    "max": 305,
+    "pct_in_range": 79,
+    "pct_low": 2,
+    "pct_high": 19,
+    "current": 63
+  }
+}
