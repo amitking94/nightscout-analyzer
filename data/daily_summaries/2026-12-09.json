@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-09",
+  "analysis": {
+    "overall": "It was a turbulent day dominated by significant high spikes after meals followed by steep drops into the low 60s as corrections caught up.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "11:43 PM",
+        "title": "Late night high",
+        "description": "Glucose drifted upward through the late evening, peaking at 242 mg/dL before a correction bolus started bringing it down overnight.",
+        "type": "high"
+      },
+      {
+        "time": "6:09 AM",
+        "title": "Early morning dip",
+        "description": "The insulin working overnight pulled readings down to 62 mg/dL right around wake-up time.",
+        "type": "low"
+      },
+      {
+        "time": "8:20 AM",
+        "title": "Post-breakfast surge",
+        "description": "Breakfast carbs caused a rapid rise to 249 mg/dL, prompting several small follow-up correction doses over the next two hours.",
+        "type": "high"
+      },
+      {
+        "time": "1:44 PM",
+        "title": "Midday low after corrections",
+        "description": "The stacked morning correction doses took effect together, pulling glucose down to 67 mg/dL right before lunch.",
+        "type": "low"
+      },
+      {
+        "time": "6:16 PM",
+        "title": "Evening low",
+        "description": "Afternoon insulin pushed levels down into the low range once more, dipping to 62 mg/dL near dinner.",
+        "type": "low"
+      }
+    ],
+    "watch_for_tomorrow": "Watch out for stacking multiple correction doses when high after meals, as the delayed overlap led to sharp low dips later in the day."
+  },
+  "stats": {
+    "avg": 149,
+    "min": 62,
+    "max": 249,
+    "pct_in_range": 64,
+    "pct_low": 6,
+    "pct_high": 30,
+    "current": 69
+  }
+}
