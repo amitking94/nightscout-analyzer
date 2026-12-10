@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-10",
+  "analysis": {
+    "overall": "You navigated a persistent high stubborn plateau through the morning and a low dip midday before finishing the afternoon and evening in a much steadier range.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "8:30 AM",
+        "title": "Morning meal spike",
+        "description": "A 60g carb breakfast led to a steady climb, requiring multiple correction boluses over a couple of hours to flatten out.",
+        "type": "high"
+      },
+      {
+        "time": "12:56 PM",
+        "title": "Midday low",
+        "description": "Glucose drifted downward to a low of 55 mg/dL following earlier correction activity before coming back up with a 70g meal.",
+        "type": "low"
+      },
+      {
+        "time": "3:11 PM",
+        "title": "Afternoon snack response",
+        "description": "A small 27g carb snack brought a brief upward bump that was successfully managed with light corrections.",
+        "type": "meal"
+      },
+      {
+        "time": "7:25 PM",
+        "title": "Steady evening meal",
+        "description": "A 40g dinner bolused in split doses kept numbers remarkably stable and well-contained within range.",
+        "type": "stable"
+      }
+    ],
+    "watch_for_tomorrow": "Watch out for morning resistance patterns similar to today's multi-correction climb after breakfast."
+  },
+  "stats": {
+    "avg": 141,
+    "min": 55,
+    "max": 244,
+    "pct_in_range": 76,
+    "pct_low": 2,
+    "pct_high": 22,
+    "current": 114
+  }
+}
