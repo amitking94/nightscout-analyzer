@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-11",
+  "analysis": {
+    "overall": "An outstanding day overall with 98% time in range and smooth control, staying between 88 and 192 mg/dL.",
+    "mood": "great",
+    "events": [
+      {
+        "time": "6:00 AM",
+        "title": "Flat overnight baseline",
+        "description": "Glucose stayed comfortably in the 110\u2013130 mg/dL range all night with minimal system adjustments needed.",
+        "type": "stable"
+      },
+      {
+        "time": "8:13 AM",
+        "title": "Well-matched breakfast",
+        "description": "After 24g of carbs, glucose rose gently to a peak of just 133 mg/dL before returning smoothly to target.",
+        "type": "meal"
+      },
+      {
+        "time": "1:29 PM",
+        "title": "Post-lunch peak",
+        "description": "Lunch carbs took glucose up to the day's peak of 192 mg/dL around 2:50 PM, but stacked corrections successfully brought it back under control by late afternoon.",
+        "type": "high"
+      },
+      {
+        "time": "5:31 PM",
+        "title": "Brief dip before dinner",
+        "description": "Glucose touched the day's low of 88 mg/dL right around pre-dinner prep, but rebounded steadily on its own without causing a low.",
+        "type": "low"
+      },
+      {
+        "time": "8:31 PM",
+        "title": "Seamless dinner bolus",
+        "description": "A larger 70g carb dinner was managed perfectly, keeping readings flat in the 100\u2013125 mg/dL range into the late night.",
+        "type": "meal"
+      }
+    ],
+    "watch_for_tomorrow": "Consider giving lunch insulin a little earlier before eating to help flatten that mid-afternoon spike."
+  },
+  "stats": {
+    "avg": 122,
+    "min": 88,
+    "max": 192,
+    "pct_in_range": 98,
+    "pct_low": 0,
+    "pct_high": 2,
+    "current": 118
+  }
+}
