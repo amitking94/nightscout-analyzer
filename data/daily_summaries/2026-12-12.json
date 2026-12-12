@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-12",
+  "analysis": {
+    "overall": "You spent 90% of the day in range with fantastic overnight baseline control, though a couple of stacked doses in the afternoon and evening created sharp temporary peaks.",
+    "mood": "good",
+    "events": [
+      {
+        "time": "5:30 AM",
+        "title": "Smooth overnight baseline",
+        "description": "After your late midnight snack settled, your glucose held beautifully flat between 90 and 110 mg/dL all through the early morning.",
+        "type": "stable"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Well-handled morning meals",
+        "description": "Your breakfast and follow-up morning carbs were bolused smoothly, keeping you sitting comfortably under 150 mg/dL.",
+        "type": "meal"
+      },
+      {
+        "time": "3:44 PM",
+        "title": "Afternoon spike and steep drop",
+        "description": "Back-to-back carb entries and quick correction boluses pushed glucose up to 216 mg/dL before the insulin caught up, pulling you down to 76 mg/dL by early evening.",
+        "type": "high"
+      },
+      {
+        "time": "8:42 PM",
+        "title": "Late meal & site change rise",
+        "description": "A larger dinner combined with a pump site change around 8:42 PM sparked a swift climb to 229 mg/dL before starting to turn around.",
+        "type": "high"
+      }
+    ],
+    "watch_for_tomorrow": "Keep an eye on stacked correction boluses when meals overlap, as the combined insulin can trigger a rapid drop later on."
+  },
+  "stats": {
+    "avg": 130,
+    "min": 76,
+    "max": 229,
+    "pct_in_range": 90,
+    "pct_low": 0,
+    "pct_high": 10,
+    "current": 214
+  }
+}
