@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-14",
+  "analysis": {
+    "overall": "The day featured a very stable overnight period followed by a significant morning spike after breakfast, and an extended stretch of low-normal glucose later in the afternoon.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "8:14 AM",
+        "title": "Breakfast Spike",
+        "description": "After a 50g carb breakfast, glucose climbed steadily over the next hour, peaking above 200 mg/dL despite multiple correction boluses.",
+        "type": "high"
+      },
+      {
+        "time": "1:13 PM",
+        "title": "Lunch Coverage",
+        "description": "A 65g carb lunch was well-managed with a 5.5u bolus, keeping glucose relatively steady before a gradual afternoon rise.",
+        "type": "meal"
+      },
+      {
+        "time": "6:20 PM",
+        "title": "Afternoon Low Drift",
+        "description": "Glucose drifted down to a minimum of 73 mg/dL and hovered in the low 70s for over an hour before automating a recovery.",
+        "type": "low"
+      },
+      {
+        "time": "8:19 PM",
+        "title": "Evening Snack Bolus",
+        "description": "A 20g carb snack led to a moderate upward trend, handled smoothly with automated adjustments and a correction dose.",
+        "type": "stable"
+      }
+    ],
+    "watch_for_tomorrow": "Keep an eye on morning insulin timing for breakfast to help flatten out that steep post-meal rise."
+  },
+  "stats": {
+    "avg": 127,
+    "min": 73,
+    "max": 217,
+    "pct_in_range": 91,
+    "pct_low": 0,
+    "pct_high": 9,
+    "current": 174
+  }
+}
