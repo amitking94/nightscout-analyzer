@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-16",
+  "analysis": {
+    "overall": "You managed an 85% time in range today, though a mid-morning meal caused a stubborn peak that took a while to bring down, followed by a brief dip in the evening.",
+    "mood": "good",
+    "events": [
+      {
+        "time": "7:58 AM",
+        "title": "Breakfast meal bolus",
+        "description": "Took 5.3u for 50g of carbs, which initially held steady before a sharp climb began a little over an hour later.",
+        "type": "meal"
+      },
+      {
+        "time": "10:38 AM",
+        "title": "Late-morning peak",
+        "description": "Glucose crested at 220 mg/dL following breakfast, lingering high for a couple of hours despite automated basal adjustments.",
+        "type": "high"
+      },
+      {
+        "time": "6:37 PM",
+        "title": "Evening low dip",
+        "description": "Dropped down to 63 mg/dL after some afternoon insulin activity, but recovered smoothly back into range within about 30 minutes.",
+        "type": "low"
+      },
+      {
+        "time": "8:33 PM",
+        "title": "Dinner bolus",
+        "description": "Delivered 1.9u for dinner as levels were rising, which successfully smoothed out the post-meal curve after an initial sharp tick upward.",
+        "type": "meal"
+      }
+    ],
+    "watch_for_tomorrow": "Keep an eye on morning pre-meal timing, as today's breakfast resulted in a multi-hour climb before settling."
+  },
+  "stats": {
+    "avg": 127,
+    "min": 63,
+    "max": 232,
+    "pct_in_range": 85,
+    "pct_low": 3,
+    "pct_high": 12,
+    "current": 188
+  }
+}
