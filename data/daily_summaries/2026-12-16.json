@@ -1,43 +1,43 @@
 {
   "date": "2026-12-16",
   "analysis": {
-    "overall": "You managed an 85% time in range today, though a mid-morning meal caused a stubborn peak that took a while to bring down, followed by a brief dip in the evening.",
-    "mood": "good",
+    "overall": "It was a mixed day with 67% time in range, impacted by an extended high overnight and a persistent low through the morning before smoothing out nicely in the afternoon.",
+    "mood": "mixed",
     "events": [
       {
-        "time": "7:58 AM",
-        "title": "Breakfast meal bolus",
-        "description": "Took 5.3u for 50g of carbs, which initially held steady before a sharp climb began a little over an hour later.",
+        "time": "8:33 PM",
+        "title": "Evening meal & bolus",
+        "description": "You bolused 1.9u for an evening meal as glucose started climbing, reaching a peak of 187 mg/dL shortly after.",
         "type": "meal"
       },
       {
-        "time": "10:38 AM",
-        "title": "Late-morning peak",
-        "description": "Glucose crested at 220 mg/dL following breakfast, lingering high for a couple of hours despite automated basal adjustments.",
+        "time": "1:59 AM",
+        "title": "Overnight elevation",
+        "description": "Glucose drifted up and remained stuck between 170-199 mg/dL for several hours, coinciding with multiple pump connectivity dropouts.",
         "type": "high"
       },
       {
-        "time": "6:37 PM",
-        "title": "Evening low dip",
-        "description": "Dropped down to 63 mg/dL after some afternoon insulin activity, but recovered smoothly back into range within about 30 minutes.",
+        "time": "8:28 AM",
+        "title": "Extended morning low",
+        "description": "Glucose dropped into the 50s and stayed flat around 54 mg/dL for over two hours despite temporary targets being set.",
         "type": "low"
       },
       {
-        "time": "8:33 PM",
-        "title": "Dinner bolus",
-        "description": "Delivered 1.9u for dinner as levels were rising, which successfully smoothed out the post-meal curve after an initial sharp tick upward.",
-        "type": "meal"
+        "time": "12:16 PM",
+        "title": "Smooth afternoon recovery",
+        "description": "Glucose steadily rose back into target range and remained exceptionally stable around 125 mg/dL through the rest of the day.",
+        "type": "stable"
       }
     ],
-    "watch_for_tomorrow": "Keep an eye on morning pre-meal timing, as today's breakfast resulted in a multi-hour climb before settling."
+    "watch_for_tomorrow": "Check pump placement and connectivity overnight, as frequent disconnects may have prevented automated adjustments during the high."
   },
   "stats": {
-    "avg": 127,
-    "min": 63,
-    "max": 232,
-    "pct_in_range": 85,
-    "pct_low": 3,
-    "pct_high": 12,
-    "current": 188
+    "avg": 125,
+    "min": 50,
+    "max": 199,
+    "pct_in_range": 67,
+    "pct_low": 20,
+    "pct_high": 14,
+    "current": 125
   }
 }
