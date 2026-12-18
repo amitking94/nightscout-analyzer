@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-18",
+  "analysis": {
+    "overall": "You had a fantastic day with 95% time in range and a low average glucose of 107 mg/dL. Except for a brief post-site-change peak and a gentle overnight low, your numbers stayed remarkably steady.",
+    "mood": "great",
+    "events": [
+      {
+        "time": "7:33 PM",
+        "title": "Dinner dip",
+        "description": "After a 2.1u meal bolus, glucose dropped down to 76 mg/dL around 8:36 PM before leveling off smoothly back into the 90s.",
+        "type": "low"
+      },
+      {
+        "time": "10:52 PM",
+        "title": "Site change and late meal rise",
+        "description": "Glucose crested at 174 mg/dL following a site change and late 44g meal, but a 3u bolus quickly steered readings back down.",
+        "type": "high"
+      },
+      {
+        "time": "2:33 AM",
+        "title": "Early morning dip",
+        "description": "Glucose drifted down to 64 mg/dL overnight. Automated temp basal adjustments eased the drop, allowing a smooth recovery back to range by sunrise.",
+        "type": "low"
+      },
+      {
+        "time": "9:32 AM",
+        "title": "Well-managed breakfast",
+        "description": "Bolusing 5.1u for 50g of carbs kept your glucose virtually flat, staying comfortably between 90 and 124 mg/dL all morning.",
+        "type": "meal"
+      }
+    ],
+    "watch_for_tomorrow": "Keep an eye on how late meals paired with site changes affect your overnight trends to avoid subtle early-morning lows."
+  },
+  "stats": {
+    "avg": 107,
+    "min": 64,
+    "max": 174,
+    "pct_in_range": 95,
+    "pct_low": 5,
+    "pct_high": 0,
+    "current": 92
+  }
+}
