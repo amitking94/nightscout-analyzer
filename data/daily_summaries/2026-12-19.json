@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-19",
+  "analysis": {
+    "overall": "You had a strong day overall with 92% time in range, staying mostly steady despite a brief early evening drop and a persistent low spot through the morning.",
+    "mood": "good",
+    "events": [
+      {
+        "time": "2:28 PM",
+        "title": "Afternoon peak",
+        "description": "Glucose crested at 190 mg/dL after rising earlier in the afternoon, but your 2u bolus brought you back into target within an hour.",
+        "type": "high"
+      },
+      {
+        "time": "6:58 PM",
+        "title": "Post-meal dip",
+        "description": "The insulin for your late-afternoon meal pulled glucose down to 67 mg/dL before naturally leveling out around 90 mg/dL.",
+        "type": "low"
+      },
+      {
+        "time": "8:53 PM",
+        "title": "Smooth dinner stability",
+        "description": "Your 2.7u dose for 30g of carbs hit the mark, holding your glucose virtually flat right around 100 mg/dL into the night.",
+        "type": "stable"
+      },
+      {
+        "time": "5:12 AM",
+        "title": "Dawn correction",
+        "description": "After floating around 160 mg/dL through the night, a 1.5u bolus brought your levels gently back into the 110s by morning.",
+        "type": "high"
+      },
+      {
+        "time": "9:37 AM",
+        "title": "Extended morning low",
+        "description": "Glucose lingered around 63\u201375 mg/dL through mid-morning, prompting a temporary target setup to help steady your numbers.",
+        "type": "low"
+      }
+    ],
+    "watch_for_tomorrow": "Keep an eye on late-afternoon meal dosing, as insulin peak activity pulled levels down into a low by early evening."
+  },
+  "stats": {
+    "avg": 116,
+    "min": 63,
+    "max": 190,
+    "pct_in_range": 92,
+    "pct_low": 4,
+    "pct_high": 3,
+    "current": 82
+  }
+}
