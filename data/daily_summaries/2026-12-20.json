@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-20",
+  "analysis": {
+    "overall": "You maintained a solid 91% time-in-range overall, though a series of overlapping meal boluses and rapid rises late in the morning created a bumpy ride up to 222 mg/dL before coming back down.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "12:36 PM",
+        "title": "Afternoon meal start",
+        "description": "A 50g carb meal with 5.1u of insulin kept you stable for a bit before some sharp double-up trends showed up about 30 minutes later.",
+        "type": "meal"
+      },
+      {
+        "time": "09:29 PM",
+        "title": "Late evening dip",
+        "description": "Glucose drifted down to 60 mg/dL following earlier meal corrections, but automated temp basals and a brief recovery brought you safely back up.",
+        "type": "low"
+      },
+      {
+        "time": "10:41 AM",
+        "title": "Late morning stacking",
+        "description": "A rapid succession of carb entries and boluses over a short window caused numbers to double up quickly, peaking at 222 mg/dL before the insulin caught up.",
+        "type": "high"
+      },
+      {
+        "time": "12:08 PM",
+        "title": "Noon meal recovery",
+        "description": "A 50g meal bolus was followed almost immediately by a sharp double-down drop, prompting automated basals to smooth out the descent.",
+        "type": "meal"
+      }
+    ],
+    "watch_for_tomorrow": "Watch out for close meal/correction spacing in the late morning, as overlapping doses can trigger rapid drops right after sharp peaks."
+  },
+  "stats": {
+    "avg": 121,
+    "min": 60,
+    "max": 222,
+    "pct_in_range": 91,
+    "pct_low": 3,
+    "pct_high": 6,
+    "current": 106
+  }
+}
