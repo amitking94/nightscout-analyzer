@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-21",
+  "analysis": {
+    "overall": "You had a strong day overall with 94% time in range, highlighted by an impressively flat breakfast response. The main challenge was a persistent late-afternoon low following your 4 PM meal dose.",
+    "mood": "good",
+    "events": [
+      {
+        "time": "4:04 PM",
+        "title": "Late afternoon low",
+        "description": "After bolusing 3.1u for 30g of carbs, glucose dropped fast and stayed down in the 50s for nearly an hour before recovering.",
+        "type": "low"
+      },
+      {
+        "time": "9:06 PM",
+        "title": "Smooth dinner handling",
+        "description": "Dosing 3u for 40g of carbs led to a minor peak of 157 mg/dL that settled back into target smoothly within two hours.",
+        "type": "meal"
+      },
+      {
+        "time": "12:38 AM",
+        "title": "Midnight rise and correction",
+        "description": "Glucose drifted up to peak at 183 mg/dL late at night, but a 1.5u correction dose at 1:20 AM quickly brought numbers back to baseline.",
+        "type": "high"
+      },
+      {
+        "time": "8:21 AM",
+        "title": "Spot-on breakfast pre-bolus",
+        "description": "Taking 5.2u for 50g of carbs was perfectly timed, keeping glucose flat between 85\u2013118 mg/dL throughout the entire morning.",
+        "type": "stable"
+      }
+    ],
+    "watch_for_tomorrow": "Watch out for late-afternoon meal boluses\u2014the 4 PM dose caused a stubborn low that took over an hour to climb out of."
+  },
+  "stats": {
+    "avg": 115,
+    "min": 53,
+    "max": 183,
+    "pct_in_range": 94,
+    "pct_low": 4,
+    "pct_high": 2,
+    "current": 86
+  }
+}
