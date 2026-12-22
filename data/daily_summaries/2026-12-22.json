@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-22",
+  "analysis": {
+    "overall": "Despite a notable high glucose stretch in the evening caused by a pump battery issue, you managed a strong recovery and spent most of the 24 hours in a healthy range.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "5:08 PM",
+        "title": "Afternoon meal",
+        "description": "A 40g carb bolus went smoothly with a brief dip before stabilizing nicely back into target range.",
+        "type": "meal"
+      },
+      {
+        "time": "7:33 PM",
+        "title": "Pump unreachable warning",
+        "description": "Connectivity issues started creeping in, preventing normal insulin delivery and letting glucose begin climbing.",
+        "type": "high"
+      },
+      {
+        "time": "9:41 PM",
+        "title": "Pump battery change",
+        "description": "After a peak near 275 mg/dL due to the battery failure, you replaced the battery and delivered correction boluses.",
+        "type": "high"
+      },
+      {
+        "time": "10:21 PM",
+        "title": "Post-correction descent",
+        "description": "Once the pump was back online, insulin kicked in and brought glucose down steadily from the 270s over a couple of hours.",
+        "type": "stable"
+      },
+      {
+        "time": "8:06 AM",
+        "title": "Morning meal",
+        "description": "A 50g carb breakfast was well-covered, leading to a gentle, controlled coast in range all morning.",
+        "type": "meal"
+      }
+    ],
+    "watch_for_tomorrow": "Keep a close eye on pump battery levels to avoid unexpected disconnects during meal times."
+  },
+  "stats": {
+    "avg": 123,
+    "min": 68,
+    "max": 275,
+    "pct_in_range": 86,
+    "pct_low": 3,
+    "pct_high": 12,
+    "current": 85
+  }
+}
