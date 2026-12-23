@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-23",
+  "analysis": {
+    "overall": "You maintained great overall control with strong time-in-range today, though you dealt with a few evening pump connectivity issues and an overnight climb.",
+    "mood": "good",
+    "events": [
+      {
+        "time": "2:29 PM",
+        "title": "Afternoon meal and recovery",
+        "description": "After floating in the low 70s, a 30g carb meal and 2.5u bolus brought you up smoothly into a stable range around 155 mg/dL.",
+        "type": "meal"
+      },
+      {
+        "time": "8:46 PM",
+        "title": "Sharp evening dip",
+        "description": "Glucose dropped quickly down to 95 mg/dL with a double-down trend shortly after some pump connectivity warnings.",
+        "type": "low"
+      },
+      {
+        "time": "11:32 PM",
+        "title": "Late-night upward drift",
+        "description": "After a site and insulin change earlier in the evening, glucose climbed up to a peak of 213 mg/dL before slowly tapering off toward morning.",
+        "type": "high"
+      },
+      {
+        "time": "8:14 AM",
+        "title": "Morning breakfast handling",
+        "description": "A 50g carb breakfast covered by 5.2u of insulin resulted in a very manageable, gentle rise to 122 mg/dL before leveling off.",
+        "type": "meal"
+      }
+    ],
+    "watch_for_tomorrow": "Keep an eye on pump connectivity and site performance, as a few communication drops and a late-night climb occurred following your site change."
+  },
+  "stats": {
+    "avg": 135,
+    "min": 68,
+    "max": 213,
+    "pct_in_range": 85,
+    "pct_low": 1,
+    "pct_high": 14,
+    "current": 89
+  }
+}
