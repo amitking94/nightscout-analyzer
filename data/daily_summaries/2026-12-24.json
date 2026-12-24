@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-24",
+  "analysis": {
+    "overall": "You spent 85% of your day in target with a solid 121 mg/dL average, though you had to navigate a few sharp lows and a post-breakfast high.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "6:41 PM",
+        "title": "Post-snack dip",
+        "description": "Glucose drifted down to 66 mg/dL about an hour after your 5:23 PM meal before steadying back out.",
+        "type": "low"
+      },
+      {
+        "time": "9:07 PM",
+        "title": "Evening low and rebound high",
+        "description": "A drop to 53 mg/dL triggered a 55g carb treat, which turned things around quickly and pushed glucose up to a peak of 206 mg/dL.",
+        "type": "high"
+      },
+      {
+        "time": "9:26 AM",
+        "title": "Breakfast spike",
+        "description": "Your 50g carb breakfast caused a steep climb, peaking at 222 mg/dL about an hour after eating.",
+        "type": "high"
+      },
+      {
+        "time": "12:31 PM",
+        "title": "Midday correction low",
+        "description": "Multiple correction doses given during the morning spike stacked up and kicked in late, pulling glucose down to 54 mg/dL.",
+        "type": "low"
+      }
+    ],
+    "watch_for_tomorrow": "Be mindful of stacking correction doses when stubborn highs occur, as the delayed insulin action led to a mid-day low."
+  },
+  "stats": {
+    "avg": 121,
+    "min": 53,
+    "max": 222,
+    "pct_in_range": 85,
+    "pct_low": 8,
+    "pct_high": 8,
+    "current": 130
+  }
+}
