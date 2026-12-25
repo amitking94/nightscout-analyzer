@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-25",
+  "analysis": {
+    "overall": "It was a turbulent 24 hours marked by sharp post-meal spikes followed by steep drops and extended lows, largely driven by correction boluses adding up quickly.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "2:38 PM",
+        "title": "Post-lunch crash",
+        "description": "After lunch and multiple stacked correction doses, glucose peaked at 206 mg/dL before plummeting into a prolonged low of 51 mg/dL.",
+        "type": "low"
+      },
+      {
+        "time": "6:01 PM",
+        "title": "Dinner peak and drop",
+        "description": "A 4u meal dose saw readings climb to 229 mg/dL, but repeated follow-up corrections brought glucose back down to a low of 56 mg/dL by 8:30 PM.",
+        "type": "high"
+      },
+      {
+        "time": "2:20 AM",
+        "title": "Extended overnight low",
+        "description": "Late-night micro-corrections given while glucose was already near 80 mg/dL led to a prolonged flat line in the 50s mg/dL until dawn.",
+        "type": "low"
+      },
+      {
+        "time": "10:49 AM",
+        "title": "Late morning meal spike",
+        "description": "A 30g carb breakfast caused a quick surge to a peak of 231 mg/dL before steadily levelling back out around 130 mg/dL.",
+        "type": "high"
+      }
+    ],
+    "watch_for_tomorrow": "Be mindful of stacking micro-correction boluses soon after meals or when glucose is already in target, as they consistently triggered severe low drops."
+  },
+  "stats": {
+    "avg": 111,
+    "min": 51,
+    "max": 231,
+    "pct_in_range": 69,
+    "pct_low": 23,
+    "pct_high": 9,
+    "current": 125
+  }
+}
