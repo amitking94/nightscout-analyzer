@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-26",
+  "analysis": {
+    "overall": "You spent 80% of your day in range despite a sharp evening rollercoaster that saw a steep high followed by a fast drop.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "2:36 PM",
+        "title": "Afternoon Low & Lunch",
+        "description": "Glucose dipped to a low of 64 mg/dL right before a 70g carb meal, which quickly brought your levels back up.",
+        "type": "low"
+      },
+      {
+        "time": "7:57 PM",
+        "title": "Evening Peak",
+        "description": "Blood sugar climbed to the day's high of 289 mg/dL after back-to-back meals alongside brief pump communication gaps.",
+        "type": "high"
+      },
+      {
+        "time": "9:01 PM",
+        "title": "Steep Crash",
+        "description": "Dinner boluses and corrections kicked in hard, bringing you down rapidly from 289 to 79 mg/dL in just over an hour.",
+        "type": "low"
+      },
+      {
+        "time": "10:47 PM",
+        "title": "Overnight Rebound",
+        "description": "Levels drifted back up to ~200 mg/dL late in the evening, requiring several small automated corrections before settling by 3 AM.",
+        "type": "high"
+      },
+      {
+        "time": "12:47 PM",
+        "title": "Post-Breakfast Climb",
+        "description": "A few hours after a ~55g breakfast bolus, glucose steadily crept up to around 240 mg/dL before a correction helped turn it around.",
+        "type": "high"
+      }
+    ],
+    "watch_for_tomorrow": "Keep an eye out for delayed spikes 2-3 hours after late morning meals to catch climbs earlier."
+  },
+  "stats": {
+    "avg": 140,
+    "min": 64,
+    "max": 289,
+    "pct_in_range": 80,
+    "pct_low": 2,
+    "pct_high": 19,
+    "current": 195
+  }
+}
