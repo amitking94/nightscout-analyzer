@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-27",
+  "analysis": {
+    "overall": "The day featured a few sharp climbs after meals, particularly a significant upward drift around midday following a 70g carb meal, but overall glucose spent a good portion within range.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "1:33 PM",
+        "title": "Afternoon Rise and Correction",
+        "description": "Glucose peaked near 262 mg/dL before a series of meal boluses and corrections brought numbers back down steadily over the next hour and a half.",
+        "type": "high"
+      },
+      {
+        "time": "5:20 PM",
+        "title": "Evening Meal and Subsequent Dip",
+        "description": "A 60g carb bolus was followed by a smooth peak and then a sharp downward trend, dipping down to 100 mg/dL by early evening.",
+        "type": "meal"
+      },
+      {
+        "time": "8:04 PM",
+        "title": "Pump Unreachable and Climb",
+        "description": "Following a 'pump unreachable' alert, glucose drifted upward from the 110s into the 230s, requiring multiple correction boluses.",
+        "type": "high"
+      },
+      {
+        "time": "10:48 AM",
+        "title": "Late Morning Meal Spike",
+        "description": "A 70g carb meal led to a steady climb past 200 mg/dL, prompting several small micro-corrections to tame the upward momentum.",
+        "type": "high"
+      }
+    ],
+    "watch_for_tomorrow": "Keep an eye on connectivity or pump alerts to catch unexpected upward drifts sooner."
+  },
+  "stats": {
+    "avg": 162,
+    "min": 100,
+    "max": 262,
+    "pct_in_range": 73,
+    "pct_low": 0,
+    "pct_high": 27,
+    "current": 221
+  }
+}
