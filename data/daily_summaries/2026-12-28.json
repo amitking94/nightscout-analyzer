@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-28",
+  "analysis": {
+    "overall": "You spent 74% of your day in range, but a late-night spike following a site change led to multiple overnight corrections and a persistent early-morning low.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "5:46 PM",
+        "title": "Evening spike & fast drop",
+        "description": "An evening meal brought a rapid jump to 259 mg/dL, but a correction bolus brought levels back down smoothly into the double digits by 7:00 PM.",
+        "type": "high"
+      },
+      {
+        "time": "12:08 AM",
+        "title": "Midnight peak after site change",
+        "description": "A late-night meal right around a pump site change led to the highest reading of the day at 272 mg/dL.",
+        "type": "high"
+      },
+      {
+        "time": "6:57 AM",
+        "title": "Early morning low",
+        "description": "Repeated small correction doses overnight gradually pulled your glucose down too far, settling at a low of 55 mg/dL around 7:00 AM.",
+        "type": "low"
+      },
+      {
+        "time": "10:10 AM",
+        "title": "Steady morning breakfast",
+        "description": "Your mid-morning meal was well covered, keeping your trend smooth and keeping levels comfortably below 160 mg/dL.",
+        "type": "stable"
+      }
+    ],
+    "watch_for_tomorrow": "Watch out for stacking small overnight corrections after late meals, as the delayed insulin action can push you low by morning."
+  },
+  "stats": {
+    "avg": 147,
+    "min": 55,
+    "max": 272,
+    "pct_in_range": 74,
+    "pct_low": 6,
+    "pct_high": 19,
+    "current": 119
+  }
+}
