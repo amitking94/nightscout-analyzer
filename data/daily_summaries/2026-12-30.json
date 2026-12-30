@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-30",
+  "analysis": {
+    "overall": "You had a solid day overall with 84% time in range, though a late-night low triggered a sharp rebound spike, followed by a post-lunch peak today.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "10:53 PM",
+        "title": "Late evening low",
+        "description": "Glucose drifted downward continuously through late evening, reaching a low of 55 mg/dL.",
+        "type": "low"
+      },
+      {
+        "time": "11:11 PM",
+        "title": "Late-night rebound spike",
+        "description": "Treating the low with 40g of carbs sent your glucose spiking up rapidly to a peak of 210 mg/dL, though stacked micro-corrections helped bring it down by 2:00 AM.",
+        "type": "high"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Smooth morning stability",
+        "description": "Your numbers stayed beautifully flat in the high 80s to low 100s for most of the morning with minimal intervention needed.",
+        "type": "stable"
+      },
+      {
+        "time": "12:43 PM",
+        "title": "Post-lunch surge",
+        "description": "A heavy 70g carb lunch pushed your numbers up to a day's peak of 219 mg/dL before your bolus brought it steadily back into range.",
+        "type": "high"
+      }
+    ],
+    "watch_for_tomorrow": "Be careful when treating bedtime lows to avoid a midnight roller coaster from over-treating or stacking corrections right after."
+  },
+  "stats": {
+    "avg": 135,
+    "min": 55,
+    "max": 219,
+    "pct_in_range": 84,
+    "pct_low": 6,
+    "pct_high": 10,
+    "current": 158
+  }
+}
