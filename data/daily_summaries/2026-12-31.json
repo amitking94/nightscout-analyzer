@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-31",
+  "analysis": {
+    "overall": "You had a solid 82% time in range and great overnight stability, but repeated correction boluses during high meal spikes led to steep crashes into low territory both yesterday afternoon and today.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "3:44 PM",
+        "title": "Afternoon meal rise and stacked corrections",
+        "description": "After eating and taking multiple small correction boluses, your glucose steadily climbed from 104 mg/dL to a peak of 242 mg/dL over two hours.",
+        "type": "high"
+      },
+      {
+        "time": "6:45 PM",
+        "title": "Extended evening low",
+        "description": "The accumulated insulin from earlier brought your glucose down quickly, keeping you hovering between 55\u201360 mg/dL for over an hour before returning to range.",
+        "type": "low"
+      },
+      {
+        "time": "1:00 AM",
+        "title": "Smooth overnight sleep",
+        "description": "Your baseline was exceptionally flat all night and through the morning, staying comfortably around 100-130 mg/dL without major interruptions.",
+        "type": "stable"
+      },
+      {
+        "time": "10:10 AM",
+        "title": "Late morning breakfast spike",
+        "description": "Following a 60g meal bolus, glucose shot up rapidly from 85 mg/dL to hit 242 mg/dL by noon.",
+        "type": "meal"
+      },
+      {
+        "time": "1:41 PM",
+        "title": "Rapid post-correction drop",
+        "description": "A series of frequent 0.3u correction doses stacked together forced a steep decline from 242 mg/dL down into the 60s within an hour and a half.",
+        "type": "low"
+      }
+    ],
+    "watch_for_tomorrow": "Be mindful of stacking multiple small correction boluses back-to-back while meal insulin is still active, as it triggered sharp late-afternoon drops on both days."
+  },
+  "stats": {
+    "avg": 126,
+    "min": 55,
+    "max": 242,
+    "pct_in_range": 82,
+    "pct_low": 7,
+    "pct_high": 11,
+    "current": 64
+  }
+}
