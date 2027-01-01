@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-01",
+  "analysis": {
+    "overall": "It was a mixed day with a couple of low dips and an overnight rise to 260 mg/dL, but you pulled back nicely with a smooth morning and 73% time in range overall.",
+    "mood": "mixed",
+    "events": [
+      {
+        "time": "7:47 PM",
+        "title": "Pre-dinner low dip",
+        "description": "Glucose trended down to a low of 58 mg/dL right before your evening meal, requiring a temporary target reset to stabilize.",
+        "type": "low"
+      },
+      {
+        "time": "9:14 PM",
+        "title": "Dinner spike and quick recovery",
+        "description": "After a 50g carb meal, sugar climbed to 220 mg/dL, but came down quickly to a stable 89 mg/dL over the next hour and a half.",
+        "type": "high"
+      },
+      {
+        "time": "1:17 AM",
+        "title": "Midnight surge",
+        "description": "Levels steadily drifted upward past midnight, reaching a high of 260 mg/dL before correction boluses gradually brought you back into target by dawn.",
+        "type": "high"
+      },
+      {
+        "time": "8:13 AM",
+        "title": "Breakfast and delayed rise",
+        "description": "Your 60g breakfast bolus held your glucose flat under 110 mg/dL initially, though a delayed rise up to 189 mg/dL showed up around 10:30 AM.",
+        "type": "meal"
+      }
+    ],
+    "watch_for_tomorrow": "Keep an eye on late-night glucose trends to help smooth out the midnight elevation after dinner."
+  },
+  "stats": {
+    "avg": 137,
+    "min": 57,
+    "max": 260,
+    "pct_in_range": 73,
+    "pct_low": 4,
+    "pct_high": 23,
+    "current": 84
+  }
+}
