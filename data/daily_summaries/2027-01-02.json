@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-02",
+  "analysis": {
+    "overall": "You had a fantastic day with 93% time in range and a strong average glucose of 113 mg/dL. The only notable bumps were a late-afternoon rise during an infusion site change and a mid-morning low following breakfast corrections.",
+    "mood": "good",
+    "events": [
+      {
+        "time": "3:52 PM",
+        "title": "Late afternoon peak & site change",
+        "description": "Glucose rose to 206 mg/dL after two carb entries and a site change around 5:42 PM. Once the new site was active, levels dropped smoothly back into range by 7:30 PM.",
+        "type": "high"
+      },
+      {
+        "time": "8:46 PM",
+        "title": "Pre-dinner low drift",
+        "description": "Glucose settled right around 68-72 mg/dL, prompting a temporary target set before dinner was eaten at 9:42 PM.",
+        "type": "low"
+      },
+      {
+        "time": "11:41 PM",
+        "title": "Overnight stubborn rise",
+        "description": "Levels drifted up to 172 mg/dL through midnight. Small corrections gradually pulled glucose back down to around 100 mg/dL by 2:30 AM for a restful night.",
+        "type": "high"
+      },
+      {
+        "time": "8:05 AM",
+        "title": "Breakfast peak and mid-morning low",
+        "description": "A 4.7u meal dose led to a rise peaking at 150 mg/dL. Subsequent correction boluses accelerated the decline, dropping glucose to 63 mg/dL around 10:25 AM.",
+        "type": "low"
+      }
+    ],
+    "watch_for_tomorrow": "Watch out for stacking correction doses after breakfast to avoid the mid-morning steep drop."
+  },
+  "stats": {
+    "avg": 113,
+    "min": 63,
+    "max": 206,
+    "pct_in_range": 93,
+    "pct_low": 3,
+    "pct_high": 4,
+    "current": 92
+  }
+}
